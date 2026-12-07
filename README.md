@@ -3,7 +3,7 @@
 
 ## About This Repository
 
-This repository contains all four tasks completed as part of the CodSoft DevOps Internship Program.
+This repository contains all four tasks completed as part of the CodSoft DevOps Program.
 
 The projects demonstrate practical knowledge of DevOps tools, containerization, version control, web server configuration, and CI/CD automation.
 
